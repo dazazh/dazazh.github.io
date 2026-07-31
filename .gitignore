@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Personal notes / working docs (not for public site)
+INFO.md
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# Placeholder
+.gitkeep
